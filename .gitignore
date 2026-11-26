@@ -1,0 +1,28 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+# Environments and generated files
+.venv/
+venv/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+*.log
+*.db
+*.sqlite*
+.DS_Store
+.run/
+runtime/
+uploads/
+**/data/chroma/
+**/data/models/
